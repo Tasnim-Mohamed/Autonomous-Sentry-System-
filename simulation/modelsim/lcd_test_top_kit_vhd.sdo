@@ -1,0 +1,2904 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+
+// 
+// Device: Altera EP4CE6E22C8 Package TQFP144
+// 
+
+//
+// This file contains Slow Corner delays for the design using part EP4CE6E22C8,
+// with speed grade 8, core voltage 1.2V, and temperature 85 Celsius
+//
+
+// 
+// This SDF file should be used for ModelSim-Altera (VHDL) only
+// 
+
+(DELAYFILE
+  (SDFVERSION "2.1")
+  (DESIGN "msg_rom")
+  (DATE "12/07/2026 22:58:12")
+  (VENDOR "Altera")
+  (PROGRAM "Quartus II 64-Bit")
+  (VERSION "Version 13.1.0 Build 162 10/23/2013 SJ Web Edition")
+  (DIVIDER .)
+  (TIMESCALE 1 ps)
+
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE \\ch\[0\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1734:1734:1734) (1539:1539:1539))
+        (IOPATH i o (3158:3158:3158) (3135:3135:3135))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE \\ch\[1\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1706:1706:1706) (1519:1519:1519))
+        (IOPATH i o (3158:3158:3158) (3135:3135:3135))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE \\ch\[2\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1395:1395:1395) (1241:1241:1241))
+        (IOPATH i o (3068:3068:3068) (3029:3029:3029))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE \\ch\[3\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1863:1863:1863) (1706:1706:1706))
+        (IOPATH i o (3157:3157:3157) (3105:3105:3105))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE \\ch\[4\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1146:1146:1146) (1067:1067:1067))
+        (IOPATH i o (3157:3157:3157) (3105:3105:3105))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE \\ch\[5\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1083:1083:1083) (994:994:994))
+        (IOPATH i o (3157:3157:3157) (3105:3105:3105))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE \\ch\[6\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1971:1971:1971) (1881:1881:1881))
+        (IOPATH i o (3157:3157:3157) (3105:3105:3105))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE \\ch\[7\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (2067:2067:2067) (1851:1851:1851))
+        (IOPATH i o (4518:4518:4518) (4585:4585:4585))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE \\msg\[1\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (764:764:764) (811:811:811))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE \\idx\[0\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (764:764:764) (811:811:811))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE \\idx\[3\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (764:764:764) (811:811:811))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE \\idx\[1\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (764:764:764) (811:811:811))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE \\idx\[2\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (766:766:766) (812:812:812))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux89\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4638:4638:4638) (4905:4905:4905))
+        (PORT datab (4370:4370:4370) (4699:4699:4699))
+        (PORT datac (3739:3739:3739) (4017:4017:4017))
+        (PORT datad (4364:4364:4364) (4611:4611:4611))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE \\msg\[0\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (764:764:764) (811:811:811))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux64\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4637:4637:4637) (4904:4904:4904))
+        (PORT datab (4370:4370:4370) (4698:4698:4698))
+        (PORT datac (3740:3740:3740) (4018:4018:4018))
+        (PORT datad (4364:4364:4364) (4611:4611:4611))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE \\msg\[2\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (766:766:766) (812:812:812))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux69\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4635:4635:4635) (4900:4900:4900))
+        (PORT datab (4367:4367:4367) (4695:4695:4695))
+        (PORT datac (3747:3747:3747) (4026:4026:4026))
+        (PORT datad (4362:4362:4362) (4609:4609:4609))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (410:410:410) (408:408:408))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (3767:3767:3767) (4032:4032:4032))
+        (PORT datab (282:282:282) (307:307:307))
+        (PORT datac (3858:3858:3858) (4083:4083:4083))
+        (PORT datad (239:239:239) (257:257:257))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux82\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4635:4635:4635) (4901:4901:4901))
+        (PORT datab (4368:4368:4368) (4696:4696:4696))
+        (PORT datac (3745:3745:3745) (4024:4024:4024))
+        (PORT datad (4363:4363:4363) (4610:4610:4610))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (283:283:283) (316:316:316))
+        (PORT datab (281:281:281) (307:307:307))
+        (PORT datac (3857:3857:3857) (4082:4082:4082))
+        (PORT datad (240:240:240) (259:259:259))
+        (IOPATH dataa combout (432:432:432) (446:446:446))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE \\idx\[4\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (766:766:766) (812:812:812))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux97\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4636:4636:4636) (4902:4902:4902))
+        (PORT datab (4369:4369:4369) (4696:4696:4696))
+        (PORT datac (3744:3744:3744) (4022:4022:4022))
+        (PORT datad (4363:4363:4363) (4610:4610:4610))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux75\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4636:4636:4636) (4902:4902:4902))
+        (PORT datab (4368:4368:4368) (4696:4696:4696))
+        (PORT datac (3745:3745:3745) (4023:4023:4023))
+        (PORT datad (4363:4363:4363) (4610:4610:4610))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (283:283:283) (316:316:316))
+        (PORT datab (281:281:281) (306:306:306))
+        (PORT datac (3858:3858:3858) (4083:4083:4083))
+        (PORT datad (3724:3724:3724) (3978:3978:3978))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (435:435:435) (424:424:424))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4265:4265:4265) (4570:4570:4570))
+        (PORT datab (281:281:281) (307:307:307))
+        (PORT datac (4199:4199:4199) (4409:4409:4409))
+        (PORT datad (241:241:241) (260:260:260))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (455:455:455) (412:412:412))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux58\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4235:4235:4235) (4489:4489:4489))
+        (PORT datab (4536:4536:4536) (4807:4807:4807))
+        (PORT datac (4204:4204:4204) (4510:4510:4510))
+        (PORT datad (4093:4093:4093) (4371:4371:4371))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux58\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4234:4234:4234) (4488:4488:4488))
+        (PORT datac (4202:4202:4202) (4509:4509:4509))
+        (PORT datad (4094:4094:4094) (4371:4371:4371))
+        (IOPATH dataa combout (453:453:453) (446:446:446))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux58\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4590:4590:4590) (4854:4854:4854))
+        (PORT datab (4289:4289:4289) (4604:4604:4604))
+        (PORT datac (248:248:248) (280:280:280))
+        (PORT datad (249:249:249) (271:271:271))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux58\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4592:4592:4592) (4856:4856:4856))
+        (PORT datab (4290:4290:4290) (4604:4604:4604))
+        (PORT datac (248:248:248) (280:280:280))
+        (PORT datad (249:249:249) (271:271:271))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux58\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (285:285:285) (318:318:318))
+        (PORT datab (3935:3935:3935) (4147:4147:4147))
+        (PORT datad (240:240:240) (259:259:259))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux5\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4255:4255:4255) (4600:4600:4600))
+        (PORT datab (4713:4713:4713) (4948:4948:4948))
+        (PORT datac (4182:4182:4182) (4491:4491:4491))
+        (PORT datad (3759:3759:3759) (4023:4023:4023))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux10\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4249:4249:4249) (4593:4593:4593))
+        (PORT datab (4723:4723:4723) (4961:4961:4961))
+        (PORT datac (4172:4172:4172) (4478:4478:4478))
+        (PORT datad (3757:3757:3757) (4022:4022:4022))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux58\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4935:4935:4935) (5170:5170:5170))
+        (PORT datab (280:280:280) (305:305:305))
+        (PORT datac (3768:3768:3768) (4040:4040:4040))
+        (PORT datad (241:241:241) (260:260:260))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux21\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4253:4253:4253) (4597:4597:4597))
+        (PORT datab (4717:4717:4717) (4953:4953:4953))
+        (PORT datac (4178:4178:4178) (4486:4486:4486))
+        (PORT datad (3758:3758:3758) (4022:4022:4022))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (455:455:455) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux14\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4249:4249:4249) (4592:4592:4592))
+        (PORT datab (4723:4723:4723) (4961:4961:4961))
+        (PORT datac (4171:4171:4171) (4477:4477:4477))
+        (PORT datad (3757:3757:3757) (4022:4022:4022))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux58\~6\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (284:284:284) (317:317:317))
+        (PORT datab (281:281:281) (307:307:307))
+        (PORT datac (4277:4277:4277) (4589:4589:4589))
+        (PORT datad (239:239:239) (258:258:258))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (285:285:285) (318:318:318))
+        (PORT datab (1298:1298:1298) (1184:1184:1184))
+        (PORT datac (4193:4193:4193) (4381:4381:4381))
+        (PORT datad (4611:4611:4611) (4806:4806:4806))
+        (IOPATH dataa combout (453:453:453) (446:446:446))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE \\msg\[3\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (764:764:764) (811:811:811))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux51\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4674:4674:4674) (4963:4963:4963))
+        (PORT datab (4469:4469:4469) (4756:4756:4756))
+        (PORT datac (3755:3755:3755) (4048:4048:4048))
+        (PORT datad (4323:4323:4323) (4654:4654:4654))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4306:4306:4306) (4607:4607:4607))
+        (PORT datad (4853:4853:4853) (4941:4941:4941))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4140:4140:4140) (4427:4427:4427))
+        (PORT datab (1643:1643:1643) (1494:1494:1494))
+        (PORT datac (4253:4253:4253) (4506:4506:4506))
+        (PORT datad (1531:1531:1531) (1369:1369:1369))
+        (IOPATH dataa combout (392:392:392) (407:407:407))
+        (IOPATH datab combout (393:393:393) (412:412:412))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4136:4136:4136) (4422:4422:4422))
+        (PORT datab (4289:4289:4289) (4604:4604:4604))
+        (PORT datac (4193:4193:4193) (4443:4443:4443))
+        (PORT datad (1528:1528:1528) (1366:1366:1366))
+        (IOPATH dataa combout (392:392:392) (407:407:407))
+        (IOPATH datab combout (393:393:393) (412:412:412))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (3760:3760:3760) (4034:4034:4034))
+        (PORT datab (283:283:283) (308:308:308))
+        (PORT datac (4250:4250:4250) (4503:4503:4503))
+        (PORT datad (265:265:265) (283:283:283))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1584:1584:1584) (1460:1460:1460))
+        (PORT datab (283:283:283) (308:308:308))
+        (PORT datac (242:242:242) (269:269:269))
+        (PORT datad (3718:3718:3718) (3982:3982:3982))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux43\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4286:4286:4286) (4636:4636:4636))
+        (PORT datab (4325:4325:4325) (4680:4680:4680))
+        (PORT datac (4664:4664:4664) (4878:4878:4878))
+        (PORT datad (4110:4110:4110) (4342:4342:4342))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux30\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4280:4280:4280) (4628:4628:4628))
+        (PORT datab (4322:4322:4322) (4676:4676:4676))
+        (PORT datac (4657:4657:4657) (4871:4871:4871))
+        (PORT datad (4108:4108:4108) (4340:4340:4340))
+        (IOPATH dataa combout (421:421:421) (418:418:418))
+        (IOPATH datab combout (435:435:435) (424:424:424))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux24\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4291:4291:4291) (4642:4642:4642))
+        (PORT datab (4327:4327:4327) (4683:4683:4683))
+        (PORT datac (4668:4668:4668) (4884:4884:4884))
+        (PORT datad (4111:4111:4111) (4344:4344:4344))
+        (IOPATH dataa combout (404:404:404) (398:398:398))
+        (IOPATH datab combout (435:435:435) (424:424:424))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux57\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4292:4292:4292) (4602:4602:4602))
+        (PORT datab (280:280:280) (305:305:305))
+        (PORT datac (3726:3726:3726) (3987:3987:3987))
+        (PORT datad (451:451:451) (429:429:429))
+        (IOPATH dataa combout (453:453:453) (418:418:418))
+        (IOPATH datab combout (455:455:455) (412:412:412))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux37\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4282:4282:4282) (4631:4631:4631))
+        (PORT datab (4323:4323:4323) (4677:4677:4677))
+        (PORT datac (4660:4660:4660) (4874:4874:4874))
+        (PORT datad (4109:4109:4109) (4341:4341:4341))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux57\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4295:4295:4295) (4606:4606:4606))
+        (PORT datab (281:281:281) (306:306:306))
+        (PORT datac (240:240:240) (267:267:267))
+        (PORT datad (241:241:241) (259:259:259))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux20\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4290:4290:4290) (4641:4641:4641))
+        (PORT datab (4327:4327:4327) (4683:4683:4683))
+        (PORT datac (4667:4667:4667) (4883:4883:4883))
+        (PORT datad (4111:4111:4111) (4343:4343:4343))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux4\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4288:4288:4288) (4639:4639:4639))
+        (PORT datab (4326:4326:4326) (4681:4681:4681))
+        (PORT datac (4666:4666:4666) (4881:4881:4881))
+        (PORT datad (4110:4110:4110) (4343:4343:4343))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux9\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4284:4284:4284) (4633:4633:4633))
+        (PORT datab (4324:4324:4324) (4678:4678:4678))
+        (PORT datac (4661:4661:4661) (4875:4875:4875))
+        (PORT datad (4109:4109:4109) (4342:4342:4342))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux57\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (3792:3792:3792) (4040:4040:4040))
+        (PORT datab (280:280:280) (306:306:306))
+        (PORT datac (240:240:240) (267:267:267))
+        (PORT datad (4224:4224:4224) (4547:4547:4547))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux13\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4283:4283:4283) (4632:4632:4632))
+        (PORT datab (4324:4324:4324) (4678:4678:4678))
+        (PORT datac (4660:4660:4660) (4874:4874:4874))
+        (PORT datad (4109:4109:4109) (4341:4341:4341))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux57\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4296:4296:4296) (4607:4607:4607))
+        (PORT datab (280:280:280) (305:305:305))
+        (PORT datac (239:239:239) (265:265:265))
+        (PORT datad (241:241:241) (259:259:259))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux50\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4286:4286:4286) (4636:4636:4636))
+        (PORT datab (4325:4325:4325) (4679:4679:4679))
+        (PORT datac (4663:4663:4663) (4878:4878:4878))
+        (PORT datad (4109:4109:4109) (4342:4342:4342))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~6\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4290:4290:4290) (4600:4600:4600))
+        (PORT datab (282:282:282) (308:308:308))
+        (PORT datac (3724:3724:3724) (3985:3985:3985))
+        (PORT datad (3822:3822:3822) (4085:4085:4085))
+        (IOPATH dataa combout (421:421:421) (418:418:418))
+        (IOPATH datab combout (407:407:407) (408:408:408))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~7\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (286:286:286) (319:319:319))
+        (PORT datab (280:280:280) (305:305:305))
+        (PORT datac (3835:3835:3835) (4049:4049:4049))
+        (PORT datad (3822:3822:3822) (4085:4085:4085))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~8\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (3865:3865:3865) (4138:4138:4138))
+        (PORT datab (282:282:282) (308:308:308))
+        (PORT datac (3835:3835:3835) (4049:4049:4049))
+        (PORT datad (239:239:239) (257:257:257))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (455:455:455) (412:412:412))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux63\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4678:4678:4678) (4968:4968:4968))
+        (PORT datab (4470:4470:4470) (4758:4758:4758))
+        (PORT datac (3747:3747:3747) (4037:4037:4037))
+        (PORT datad (4325:4325:4325) (4656:4656:4656))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux68\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4676:4676:4676) (4965:4965:4965))
+        (PORT datab (4469:4469:4469) (4757:4757:4757))
+        (PORT datac (3752:3752:3752) (4044:4044:4044))
+        (PORT datad (4324:4324:4324) (4654:4654:4654))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (3765:3765:3765) (4033:4033:4033))
+        (PORT datab (281:281:281) (307:307:307))
+        (PORT datac (239:239:239) (266:266:266))
+        (PORT datad (3905:3905:3905) (4123:4123:4123))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux88\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4677:4677:4677) (4966:4966:4966))
+        (PORT datab (4470:4470:4470) (4757:4757:4757))
+        (PORT datac (3750:3750:3750) (4041:4041:4041))
+        (PORT datad (4324:4324:4324) (4655:4655:4655))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux81\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4676:4676:4676) (4964:4964:4964))
+        (PORT datab (4469:4469:4469) (4757:4757:4757))
+        (PORT datac (3753:3753:3753) (4045:4045:4045))
+        (PORT datad (4323:4323:4323) (4654:4654:4654))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (284:284:284) (317:317:317))
+        (PORT datab (3966:3966:3966) (4172:4172:4172))
+        (PORT datac (240:240:240) (267:267:267))
+        (PORT datad (240:240:240) (259:259:259))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux96\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4675:4675:4675) (4963:4963:4963))
+        (PORT datab (4469:4469:4469) (4756:4756:4756))
+        (PORT datac (3754:3754:3754) (4047:4047:4047))
+        (PORT datad (4323:4323:4323) (4654:4654:4654))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (393:393:393) (408:408:408))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Add0\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4733:4733:4733) (4955:4955:4955))
+        (PORT datab (4307:4307:4307) (4616:4616:4616))
+        (PORT datac (4924:4924:4924) (5163:5163:5163))
+        (PORT datad (4669:4669:4669) (4956:4956:4956))
+        (IOPATH dataa combout (420:420:420) (428:428:428))
+        (IOPATH datab combout (432:432:432) (433:433:433))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Add2\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4733:4733:4733) (4999:4999:4999))
+        (PORT datab (4278:4278:4278) (4504:4504:4504))
+        (PORT datac (4222:4222:4222) (4514:4514:4514))
+        (PORT datad (3737:3737:3737) (4005:4005:4005))
+        (IOPATH dataa combout (392:392:392) (398:398:398))
+        (IOPATH datab combout (393:393:393) (408:408:408))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Add2\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (4292:4292:4292) (4524:4524:4524))
+        (PORT datad (265:265:265) (283:283:283))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux74\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1890:1890:1890) (1883:1883:1883))
+        (PORT datab (295:295:295) (330:330:330))
+        (PORT datac (4223:4223:4223) (4515:4515:4515))
+        (PORT datad (4214:4214:4214) (4453:4453:4453))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (457:457:457) (489:489:489))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~10\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (3764:3764:3764) (4033:4033:4033))
+        (PORT datab (280:280:280) (305:305:305))
+        (PORT datac (1853:1853:1853) (1679:1679:1679))
+        (PORT datad (3906:3906:3906) (4124:4124:4124))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~11\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4311:4311:4311) (4618:4618:4618))
+        (PORT datab (876:876:876) (837:837:837))
+        (PORT datac (3760:3760:3760) (4039:4039:4039))
+        (PORT datad (868:868:868) (821:821:821))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~9\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1701:1701:1701) (1562:1562:1562))
+        (PORT datac (3760:3760:3760) (4040:4040:4040))
+        (IOPATH dataa combout (453:453:453) (446:446:446))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~12\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1220:1220:1220) (1122:1122:1122))
+        (PORT datab (282:282:282) (308:308:308))
+        (PORT datac (4630:4630:4630) (4866:4866:4866))
+        (PORT datad (241:241:241) (260:260:260))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (455:455:455) (436:436:436))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~19\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4734:4734:4734) (4956:4956:4956))
+        (PORT datab (4304:4304:4304) (4610:4610:4610))
+        (PORT datac (4137:4137:4137) (4347:4347:4347))
+        (PORT datad (4661:4661:4661) (4946:4946:4946))
+        (IOPATH dataa combout (393:393:393) (398:398:398))
+        (IOPATH datab combout (393:393:393) (408:408:408))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~17\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4733:4733:4733) (4955:4955:4955))
+        (PORT datab (4305:4305:4305) (4612:4612:4612))
+        (PORT datac (4137:4137:4137) (4348:4348:4348))
+        (PORT datad (4664:4664:4664) (4949:4949:4949))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~16\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4733:4733:4733) (4955:4955:4955))
+        (PORT datab (4307:4307:4307) (4615:4615:4615))
+        (PORT datac (4137:4137:4137) (4348:4348:4348))
+        (PORT datad (4668:4668:4668) (4954:4954:4954))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (393:393:393) (408:408:408))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~18\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4192:4192:4192) (4460:4460:4460))
+        (PORT datab (281:281:281) (306:306:306))
+        (PORT datac (239:239:239) (265:265:265))
+        (PORT datad (283:283:283) (307:307:307))
+        (IOPATH dataa combout (456:456:456) (486:486:486))
+        (IOPATH datab combout (457:457:457) (489:489:489))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~15\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4733:4733:4733) (4955:4955:4955))
+        (PORT datab (4306:4306:4306) (4613:4613:4613))
+        (PORT datac (4137:4137:4137) (4348:4348:4348))
+        (PORT datad (4666:4666:4666) (4951:4951:4951))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~20\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4194:4194:4194) (4462:4462:4462))
+        (PORT datab (281:281:281) (307:307:307))
+        (PORT datac (241:241:241) (268:268:268))
+        (PORT datad (242:242:242) (260:260:260))
+        (IOPATH dataa combout (438:438:438) (448:448:448))
+        (IOPATH datab combout (437:437:437) (436:436:436))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux49\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4680:4680:4680) (4970:4970:4970))
+        (PORT datab (4471:4471:4471) (4759:4759:4759))
+        (PORT datac (3743:3743:3743) (4034:4034:4034))
+        (PORT datad (4326:4326:4326) (4658:4658:4658))
+        (IOPATH dataa combout (421:421:421) (418:418:418))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~30\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (5578:5578:5578) (5678:5678:5678))
+        (PORT datac (3642:3642:3642) (3879:3879:3879))
+        (PORT datad (4848:4848:4848) (4936:4936:4936))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~21\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (3641:3641:3641) (3878:3878:3878))
+        (PORT datad (5535:5535:5535) (5624:5624:5624))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~31\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (301:301:301) (342:342:342))
+        (PORT datab (297:297:297) (336:336:336))
+        (PORT datac (4444:4444:4444) (4649:4649:4649))
+        (PORT datad (276:276:276) (297:297:297))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~22\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4305:4305:4305) (4606:4606:4606))
+        (PORT datab (3821:3821:3821) (4071:4071:4071))
+        (PORT datac (3636:3636:3636) (3874:3874:3874))
+        (PORT datad (4854:4854:4854) (4942:4942:4942))
+        (IOPATH dataa combout (421:421:421) (418:418:418))
+        (IOPATH datab combout (407:407:407) (408:408:408))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux95\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4250:4250:4250) (4593:4593:4593))
+        (PORT datab (4722:4722:4722) (4959:4959:4959))
+        (PORT datac (4173:4173:4173) (4479:4479:4479))
+        (PORT datad (3757:3757:3757) (4022:4022:4022))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux62\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4251:4251:4251) (4562:4562:4562))
+        (PORT datab (4289:4289:4289) (4604:4604:4604))
+        (PORT datad (3875:3875:3875) (4099:4099:4099))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux67\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4234:4234:4234) (4487:4487:4487))
+        (PORT datab (4290:4290:4290) (4605:4605:4605))
+        (PORT datac (4201:4201:4201) (4508:4508:4508))
+        (PORT datad (3874:3874:3874) (4098:4098:4098))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux73\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4355:4355:4355) (4696:4696:4696))
+        (PORT datab (4178:4178:4178) (4440:4440:4440))
+        (PORT datac (3955:3955:3955) (4187:4187:4187))
+        (PORT datad (4526:4526:4526) (4763:4763:4763))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux80\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4356:4356:4356) (4698:4698:4698))
+        (PORT datab (4180:4180:4180) (4442:4442:4442))
+        (PORT datac (3952:3952:3952) (4184:4184:4184))
+        (PORT datad (4525:4525:4525) (4762:4762:4762))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~24\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4658:4658:4658) (4793:4793:4793))
+        (PORT datab (4265:4265:4265) (4591:4591:4591))
+        (PORT datad (4144:4144:4144) (4422:4422:4422))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (393:393:393) (412:412:412))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~23\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (4262:4262:4262) (4587:4587:4587))
+        (PORT datad (4590:4590:4590) (4737:4737:4737))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~25\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (283:283:283) (316:316:316))
+        (PORT datab (282:282:282) (308:308:308))
+        (PORT datac (248:248:248) (279:279:279))
+        (PORT datad (251:251:251) (276:276:276))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~26\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (283:283:283) (315:315:315))
+        (PORT datab (283:283:283) (308:308:308))
+        (PORT datac (1164:1164:1164) (1067:1067:1067))
+        (PORT datad (1528:1528:1528) (1367:1367:1367))
+        (IOPATH dataa combout (420:420:420) (428:428:428))
+        (IOPATH datab combout (407:407:407) (408:408:408))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~27\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4305:4305:4305) (4606:4606:4606))
+        (PORT datac (3636:3636:3636) (3874:3874:3874))
+        (PORT datad (3759:3759:3759) (4021:4021:4021))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~28\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1260:1260:1260) (1188:1188:1188))
+        (PORT datab (1061:1061:1061) (955:955:955))
+        (PORT datac (258:258:258) (296:296:296))
+        (PORT datad (258:258:258) (288:288:288))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (455:455:455) (436:436:436))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux87\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4680:4680:4680) (4971:4971:4971))
+        (PORT datab (4471:4471:4471) (4759:4759:4759))
+        (PORT datac (3743:3743:3743) (4033:4033:4033))
+        (PORT datad (4327:4327:4327) (4658:4658:4658))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (455:455:455) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~29\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1547:1547:1547) (1372:1372:1372))
+        (PORT datab (297:297:297) (329:329:329))
+        (PORT datac (240:240:240) (267:267:267))
+        (PORT datad (1605:1605:1605) (1517:1517:1517))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~32\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1807:1807:1807) (1649:1649:1649))
+        (PORT datab (298:298:298) (337:337:337))
+        (PORT datac (248:248:248) (280:280:280))
+        (PORT datad (240:240:240) (258:258:258))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux29\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4631:4631:4631) (4826:4826:4826))
+        (PORT datab (4312:4312:4312) (4653:4653:4653))
+        (PORT datac (4159:4159:4159) (4421:4421:4421))
+        (PORT datad (3932:3932:3932) (4155:4155:4155))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux39\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4632:4632:4632) (4827:4827:4827))
+        (PORT datab (4309:4309:4309) (4649:4649:4649))
+        (PORT datac (4160:4160:4160) (4423:4423:4423))
+        (PORT datad (3929:3929:3929) (4153:4153:4153))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (455:455:455) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~13\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4168:4168:4168) (4426:4426:4426))
+        (PORT datab (284:284:284) (310:310:310))
+        (PORT datac (4284:4284:4284) (4593:4593:4593))
+        (PORT datad (267:267:267) (303:303:303))
+        (IOPATH dataa combout (456:456:456) (486:486:486))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux42\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4633:4633:4633) (4828:4828:4828))
+        (PORT datab (4303:4303:4303) (4642:4642:4642))
+        (PORT datac (4162:4162:4162) (4425:4425:4425))
+        (PORT datad (3926:3926:3926) (4149:4149:4149))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux36\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4632:4632:4632) (4826:4826:4826))
+        (PORT datab (4313:4313:4313) (4654:4654:4654))
+        (PORT datac (4159:4159:4159) (4421:4421:4421))
+        (PORT datad (3932:3932:3932) (4156:4156:4156))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~14\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (282:282:282) (315:315:315))
+        (PORT datab (280:280:280) (306:306:306))
+        (PORT datac (4284:4284:4284) (4594:4594:4594))
+        (PORT datad (243:243:243) (262:262:262))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (437:437:437) (436:436:436))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~33\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1920:1920:1920) (1813:1813:1813))
+        (PORT datab (282:282:282) (308:308:308))
+        (PORT datac (1096:1096:1096) (997:997:997))
+        (PORT datad (256:256:256) (287:287:287))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux34\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4250:4250:4250) (4594:4594:4594))
+        (PORT datab (4721:4721:4721) (4959:4959:4959))
+        (PORT datad (3758:3758:3758) (4022:4022:4022))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux18\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4252:4252:4252) (4596:4596:4596))
+        (PORT datab (4719:4719:4719) (4955:4955:4955))
+        (PORT datac (4176:4176:4176) (4483:4483:4483))
+        (PORT datad (3758:3758:3758) (4022:4022:4022))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux2\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4255:4255:4255) (4600:4600:4600))
+        (PORT datab (4714:4714:4714) (4948:4948:4948))
+        (PORT datac (4182:4182:4182) (4490:4490:4490))
+        (PORT datad (3759:3759:3759) (4023:4023:4023))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux7\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4250:4250:4250) (4594:4594:4594))
+        (PORT datab (4721:4721:4721) (4958:4958:4958))
+        (PORT datac (4174:4174:4174) (4481:4481:4481))
+        (PORT datad (3758:3758:3758) (4022:4022:4022))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~40\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (283:283:283) (315:315:315))
+        (PORT datab (3820:3820:3820) (4078:4078:4078))
+        (PORT datac (240:240:240) (267:267:267))
+        (PORT datad (4662:4662:4662) (4928:4928:4928))
+        (IOPATH dataa combout (456:456:456) (486:486:486))
+        (IOPATH datab combout (457:457:457) (489:489:489))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~41\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (293:293:293) (332:332:332))
+        (PORT datab (282:282:282) (307:307:307))
+        (PORT datac (4280:4280:4280) (4593:4593:4593))
+        (PORT datad (240:240:240) (258:258:258))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (410:410:410) (408:408:408))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux48\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4680:4680:4680) (4971:4971:4971))
+        (PORT datab (4471:4471:4471) (4759:4759:4759))
+        (PORT datac (3742:3742:3742) (4032:4032:4032))
+        (PORT datad (4327:4327:4327) (4658:4658:4658))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux66\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4358:4358:4358) (4700:4700:4700))
+        (PORT datab (4181:4181:4181) (4444:4444:4444))
+        (PORT datac (3949:3949:3949) (4181:4181:4181))
+        (PORT datad (4523:4523:4523) (4760:4760:4760))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (455:455:455) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~42\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4359:4359:4359) (4701:4701:4701))
+        (PORT datab (4182:4182:4182) (4445:4445:4445))
+        (PORT datac (3948:3948:3948) (4179:4179:4179))
+        (PORT datad (4523:4523:4523) (4759:4759:4759))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~43\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (282:282:282) (315:315:315))
+        (PORT datab (288:288:288) (316:316:316))
+        (PORT datac (248:248:248) (279:279:279))
+        (PORT datad (4523:4523:4523) (4760:4760:4760))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux61\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4357:4357:4357) (4699:4699:4699))
+        (PORT datab (4180:4180:4180) (4443:4443:4443))
+        (PORT datac (3951:3951:3951) (4183:4183:4183))
+        (PORT datad (4524:4524:4524) (4761:4761:4761))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (472:472:472) (462:462:462))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~44\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (750:750:750) (686:686:686))
+        (PORT datab (803:803:803) (729:729:729))
+        (PORT datac (713:713:713) (643:643:643))
+        (PORT datad (276:276:276) (298:298:298))
+        (IOPATH dataa combout (405:405:405) (398:398:398))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux94\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4679:4679:4679) (4970:4970:4970))
+        (PORT datab (4470:4470:4470) (4759:4759:4759))
+        (PORT datac (3744:3744:3744) (4035:4035:4035))
+        (PORT datad (4326:4326:4326) (4657:4657:4657))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~45\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1545:1545:1545) (1369:1369:1369))
+        (PORT datab (1564:1564:1564) (1438:1438:1438))
+        (PORT datac (259:259:259) (297:297:297))
+        (PORT datad (259:259:259) (288:288:288))
+        (IOPATH dataa combout (404:404:404) (398:398:398))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~46\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (284:284:284) (316:316:316))
+        (PORT datab (2090:2090:2090) (1889:1889:1889))
+        (PORT datac (261:261:261) (299:299:299))
+        (PORT datad (239:239:239) (257:257:257))
+        (IOPATH dataa combout (453:453:453) (446:446:446))
+        (IOPATH datab combout (410:410:410) (408:408:408))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~47\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1994:1994:1994) (1804:1804:1804))
+        (PORT datab (300:300:300) (339:339:339))
+        (PORT datac (248:248:248) (280:280:280))
+        (PORT datad (243:243:243) (262:262:262))
+        (IOPATH dataa combout (432:432:432) (446:446:446))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~34\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4194:4194:4194) (4462:4462:4462))
+        (PORT datab (4303:4303:4303) (4610:4610:4610))
+        (PORT datac (4136:4136:4136) (4347:4347:4347))
+        (PORT datad (4660:4660:4660) (4944:4944:4944))
+        (IOPATH dataa combout (432:432:432) (446:446:446))
+        (IOPATH datab combout (437:437:437) (436:436:436))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~38\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4194:4194:4194) (4462:4462:4462))
+        (PORT datab (4303:4303:4303) (4609:4609:4609))
+        (PORT datac (4136:4136:4136) (4347:4347:4347))
+        (PORT datad (4659:4659:4659) (4943:4943:4943))
+        (IOPATH dataa combout (392:392:392) (398:398:398))
+        (IOPATH datab combout (393:393:393) (408:408:408))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~36\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4193:4193:4193) (4460:4460:4460))
+        (PORT datab (4305:4305:4305) (4613:4613:4613))
+        (PORT datac (4137:4137:4137) (4348:4348:4348))
+        (PORT datad (4665:4665:4665) (4950:4950:4950))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (455:455:455) (433:433:433))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~35\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4193:4193:4193) (4461:4461:4461))
+        (PORT datab (4304:4304:4304) (4611:4611:4611))
+        (PORT datac (4137:4137:4137) (4348:4348:4348))
+        (PORT datad (4662:4662:4662) (4947:4947:4947))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Add0\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4734:4734:4734) (4956:4956:4956))
+        (PORT datab (4302:4302:4302) (4609:4609:4609))
+        (PORT datad (4658:4658:4658) (4942:4942:4942))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (435:435:435) (433:433:433))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~37\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (285:285:285) (318:318:318))
+        (PORT datab (281:281:281) (307:307:307))
+        (PORT datac (265:265:265) (291:291:291))
+        (PORT datad (288:288:288) (313:313:313))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (455:455:455) (436:436:436))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~39\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (285:285:285) (318:318:318))
+        (PORT datab (283:283:283) (309:309:309))
+        (PORT datac (242:242:242) (269:269:269))
+        (PORT datad (282:282:282) (305:305:305))
+        (IOPATH dataa combout (404:404:404) (398:398:398))
+        (IOPATH datab combout (410:410:410) (408:408:408))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~48\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (301:301:301) (343:343:343))
+        (PORT datab (1267:1267:1267) (1192:1192:1192))
+        (PORT datac (239:239:239) (266:266:266))
+        (PORT datad (2152:2152:2152) (1943:1943:1943))
+        (IOPATH dataa combout (453:453:453) (418:418:418))
+        (IOPATH datab combout (455:455:455) (412:412:412))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4357:4357:4357) (4698:4698:4698))
+        (PORT datab (4204:4204:4204) (4470:4470:4470))
+        (PORT datac (4133:4133:4133) (4398:4398:4398))
+        (PORT datad (4588:4588:4588) (4735:4735:4735))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (472:472:472) (462:462:462))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~6\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4355:4355:4355) (4697:4697:4697))
+        (PORT datab (4206:4206:4206) (4473:4473:4473))
+        (PORT datac (4132:4132:4132) (4396:4396:4396))
+        (PORT datad (4586:4586:4586) (4732:4732:4732))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~15\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (284:284:284) (316:316:316))
+        (PORT datab (4590:4590:4590) (4814:4814:4814))
+        (PORT datac (3956:3956:3956) (4189:4189:4189))
+        (PORT datad (4282:4282:4282) (4635:4635:4635))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~16\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4357:4357:4357) (4699:4699:4699))
+        (PORT datab (281:281:281) (306:306:306))
+        (PORT datac (241:241:241) (268:268:268))
+        (PORT datad (4524:4524:4524) (4761:4761:4761))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~8\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4355:4355:4355) (4696:4696:4696))
+        (PORT datab (4178:4178:4178) (4439:4439:4439))
+        (PORT datac (3956:3956:3956) (4189:4189:4189))
+        (PORT datad (4526:4526:4526) (4764:4764:4764))
+        (IOPATH dataa combout (421:421:421) (428:428:428))
+        (IOPATH datab combout (435:435:435) (424:424:424))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~7\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1892:1892:1892) (1886:1886:1886))
+        (PORT datab (1477:1477:1477) (1439:1439:1439))
+        (PORT datad (3859:3859:3859) (4092:4092:4092))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~9\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (283:283:283) (315:315:315))
+        (PORT datab (2355:2355:2355) (2130:2130:2130))
+        (PORT datac (4131:4131:4131) (4395:4395:4395))
+        (PORT datad (4145:4145:4145) (4423:4423:4423))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (410:410:410) (408:408:408))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~10\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (285:285:285) (318:318:318))
+        (PORT datab (4267:4267:4267) (4594:4594:4594))
+        (PORT datac (239:239:239) (265:265:265))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux47\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4676:4676:4676) (4965:4965:4965))
+        (PORT datab (4469:4469:4469) (4757:4757:4757))
+        (PORT datac (3751:3751:3751) (4043:4043:4043))
+        (PORT datad (4324:4324:4324) (4655:4655:4655))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux54\~6\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4318:4318:4318) (4628:4628:4628))
+        (PORT datab (869:869:869) (835:835:835))
+        (PORT datac (4537:4537:4537) (4769:4769:4769))
+        (PORT datad (4159:4159:4159) (4325:4325:4325))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux40\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4253:4253:4253) (4598:4598:4598))
+        (PORT datab (4716:4716:4716) (4952:4952:4952))
+        (PORT datac (4179:4179:4179) (4486:4486:4486))
+        (PORT datad (3758:3758:3758) (4022:4022:4022))
+        (IOPATH dataa combout (432:432:432) (446:446:446))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux54\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (291:291:291) (330:330:330))
+        (PORT datab (4329:4329:4329) (4628:4628:4628))
+        (PORT datac (3767:3767:3767) (4038:4038:4038))
+        (PORT datad (240:240:240) (259:259:259))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux27\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4733:4733:4733) (4955:4955:4955))
+        (PORT datab (4306:4306:4306) (4614:4614:4614))
+        (PORT datac (4923:4923:4923) (5162:5162:5162))
+        (PORT datad (4667:4667:4667) (4953:4953:4953))
+        (IOPATH dataa combout (421:421:421) (418:418:418))
+        (IOPATH datab combout (407:407:407) (408:408:408))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux54\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4313:4313:4313) (4622:4622:4622))
+        (PORT datab (759:759:759) (699:699:699))
+        (PORT datac (1658:1658:1658) (1608:1608:1608))
+        (PORT datad (4158:4158:4158) (4324:4324:4324))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (435:435:435) (433:433:433))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~49\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4256:4256:4256) (4514:4514:4514))
+        (PORT datab (4586:4586:4586) (4805:4805:4805))
+        (PORT datac (3766:3766:3766) (4016:4016:4016))
+        (PORT datad (4589:4589:4589) (4799:4799:4799))
+        (IOPATH dataa combout (405:405:405) (398:398:398))
+        (IOPATH datab combout (432:432:432) (433:433:433))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux11\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4256:4256:4256) (4515:4515:4515))
+        (PORT datab (4587:4587:4587) (4806:4806:4806))
+        (PORT datac (3766:3766:3766) (4016:4016:4016))
+        (PORT datad (4589:4589:4589) (4799:4799:4799))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (472:472:472) (462:462:462))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux54\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1693:1693:1693) (1652:1652:1652))
+        (PORT datac (248:248:248) (279:279:279))
+        (PORT datad (240:240:240) (258:258:258))
+        (IOPATH datab combout (455:455:455) (436:436:436))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Add0\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (4303:4303:4303) (4610:4610:4610))
+        (PORT datad (4660:4660:4660) (4945:4945:4945))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux1\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1895:1895:1895) (1890:1890:1890))
+        (PORT datab (4308:4308:4308) (4567:4567:4567))
+        (PORT datac (1412:1412:1412) (1379:1379:1379))
+        (PORT datad (1413:1413:1413) (1386:1386:1386))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux1\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (282:282:282) (307:307:307))
+        (PORT datad (4213:4213:4213) (4451:4451:4451))
+        (IOPATH datab combout (410:410:410) (408:408:408))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux54\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (284:284:284) (316:316:316))
+        (PORT datab (282:282:282) (307:307:307))
+        (PORT datac (1533:1533:1533) (1403:1403:1403))
+        (PORT datad (4157:4157:4157) (4323:4323:4323))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~50\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (282:282:282) (315:315:315))
+        (PORT datab (4679:4679:4679) (4908:4908:4908))
+        (PORT datac (3754:3754:3754) (4032:4032:4032))
+        (PORT datad (241:241:241) (260:260:260))
+        (IOPATH dataa combout (453:453:453) (413:413:413))
+        (IOPATH datab combout (455:455:455) (424:424:424))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~51\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1698:1698:1698) (1558:1558:1558))
+        (PORT datab (4674:4674:4674) (4902:4902:4902))
+        (PORT datac (1221:1221:1221) (1148:1148:1148))
+        (PORT datad (241:241:241) (259:259:259))
+        (IOPATH dataa combout (392:392:392) (398:398:398))
+        (IOPATH datab combout (455:455:455) (436:436:436))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~14\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4731:4731:4731) (4997:4997:4997))
+        (PORT datab (4276:4276:4276) (4501:4501:4501))
+        (PORT datac (4224:4224:4224) (4517:4517:4517))
+        (PORT datad (3816:3816:3816) (4100:4100:4100))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~15\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (284:284:284) (317:317:317))
+        (PORT datab (3877:3877:3877) (4150:4150:4150))
+        (PORT datac (4227:4227:4227) (4520:4520:4520))
+        (PORT datad (3735:3735:3735) (4004:4004:4004))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux46\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4729:4729:4729) (4994:4994:4994))
+        (PORT datab (4272:4272:4272) (4496:4496:4496))
+        (PORT datac (4228:4228:4228) (4521:4521:4521))
+        (PORT datad (3735:3735:3735) (4004:4004:4004))
+        (IOPATH dataa combout (456:456:456) (486:486:486))
+        (IOPATH datab combout (457:457:457) (489:489:489))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~9\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (3932:3932:3932) (4153:4153:4153))
+        (PORT datab (3877:3877:3877) (4150:4150:4150))
+        (PORT datac (239:239:239) (266:266:266))
+        (PORT datad (257:257:257) (290:290:290))
+        (IOPATH dataa combout (392:392:392) (398:398:398))
+        (IOPATH datab combout (393:393:393) (408:408:408))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~6\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1896:1896:1896) (1891:1891:1891))
+        (PORT datab (3877:3877:3877) (4149:4149:4149))
+        (PORT datac (1412:1412:1412) (1379:1379:1379))
+        (PORT datad (3861:3861:3861) (4094:4094:4094))
+        (IOPATH dataa combout (471:471:471) (481:481:481))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~12\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (585:585:585) (551:551:551))
+        (PORT datab (282:282:282) (308:308:308))
+        (PORT datac (4291:4291:4291) (4524:4524:4524))
+        (PORT datad (1416:1416:1416) (1390:1390:1390))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux46\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1897:1897:1897) (1892:1892:1892))
+        (PORT datab (301:301:301) (337:337:337))
+        (PORT datac (1411:1411:1411) (1378:1378:1378))
+        (PORT datad (1413:1413:1413) (1386:1386:1386))
+        (IOPATH dataa combout (456:456:456) (486:486:486))
+        (IOPATH datab combout (457:457:457) (489:489:489))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~7\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (310:310:310) (355:355:355))
+        (PORT datab (4305:4305:4305) (4644:4644:4644))
+        (PORT datac (4285:4285:4285) (4595:4595:4595))
+        (PORT datad (4239:4239:4239) (4431:4431:4431))
+        (IOPATH dataa combout (404:404:404) (398:398:398))
+        (IOPATH datab combout (455:455:455) (436:436:436))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~13\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (283:283:283) (315:315:315))
+        (PORT datab (3877:3877:3877) (4150:4150:4150))
+        (PORT datac (2319:2319:2319) (2151:2151:2151))
+        (PORT datad (3860:3860:3860) (4093:4093:4093))
+        (IOPATH dataa combout (456:456:456) (486:486:486))
+        (IOPATH datab combout (457:457:457) (489:489:489))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~8\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4335:4335:4335) (4570:4570:4570))
+        (PORT datab (281:281:281) (307:307:307))
+        (PORT datac (4256:4256:4256) (4528:4528:4528))
+        (PORT datad (240:240:240) (258:258:258))
+        (IOPATH dataa combout (453:453:453) (418:418:418))
+        (IOPATH datab combout (455:455:455) (412:412:412))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~10\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (285:285:285) (318:318:318))
+        (PORT datab (282:282:282) (308:308:308))
+        (PORT datac (4291:4291:4291) (4524:4524:4524))
+        (PORT datad (241:241:241) (259:259:259))
+        (IOPATH dataa combout (453:453:453) (446:446:446))
+        (IOPATH datab combout (410:410:410) (408:408:408))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (4680:4680:4680) (4909:4909:4909))
+        (PORT datac (3767:3767:3767) (4017:4017:4017))
+        (PORT datad (4587:4587:4587) (4797:4797:4797))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux53\~11\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1694:1694:1694) (1553:1553:1553))
+        (PORT datab (1693:1693:1693) (1542:1542:1542))
+        (PORT datac (3754:3754:3754) (4033:4033:4033))
+        (PORT datad (239:239:239) (257:257:257))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux45\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4236:4236:4236) (4490:4490:4490))
+        (PORT datab (4289:4289:4289) (4604:4604:4604))
+        (PORT datac (4205:4205:4205) (4512:4512:4512))
+        (PORT datad (3875:3875:3875) (4099:4099:4099))
+        (IOPATH dataa combout (404:404:404) (398:398:398))
+        (IOPATH datab combout (435:435:435) (424:424:424))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux52\~7\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (285:285:285) (317:317:317))
+        (PORT datab (4236:4236:4236) (4422:4422:4422))
+        (PORT datac (4496:4496:4496) (4771:4771:4771))
+        (PORT datad (4095:4095:4095) (4372:4372:4372))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux56\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (4309:4309:4309) (4650:4650:4650))
+        (PORT datac (4123:4123:4123) (4379:4379:4379))
+        (PORT datad (265:265:265) (301:301:301))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux52\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4633:4633:4633) (4828:4828:4828))
+        (PORT datab (4218:4218:4218) (4465:4465:4465))
+        (PORT datac (4123:4123:4123) (4378:4378:4378))
+        (PORT datad (3925:3925:3925) (4147:4147:4147))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux52\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4633:4633:4633) (4827:4827:4827))
+        (PORT datab (4217:4217:4217) (4463:4463:4463))
+        (PORT datac (4123:4123:4123) (4379:4379:4379))
+        (PORT datad (3927:3927:3927) (4150:4150:4150))
+        (IOPATH dataa combout (471:471:471) (453:453:453))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux52\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4562:4562:4562) (4808:4808:4808))
+        (PORT datab (280:280:280) (305:305:305))
+        (PORT datac (4285:4285:4285) (4594:4594:4594))
+        (PORT datad (240:240:240) (258:258:258))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux52\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (283:283:283) (316:316:316))
+        (PORT datac (4286:4286:4286) (4595:4595:4595))
+        (PORT datad (4239:4239:4239) (4431:4431:4431))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux26\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4632:4632:4632) (4826:4826:4826))
+        (PORT datab (4310:4310:4310) (4651:4651:4651))
+        (PORT datac (4159:4159:4159) (4422:4422:4422))
+        (PORT datad (3931:3931:3931) (4154:4154:4154))
+        (IOPATH dataa combout (404:404:404) (398:398:398))
+        (IOPATH datab combout (410:410:410) (408:408:408))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux56\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (309:309:309) (354:354:354))
+        (PORT datac (4123:4123:4123) (4378:4378:4378))
+        (PORT datad (239:239:239) (258:258:258))
+        (IOPATH dataa combout (471:471:471) (472:472:472))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux52\~6\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (283:283:283) (316:316:316))
+        (PORT datab (282:282:282) (307:307:307))
+        (PORT datac (239:239:239) (265:265:265))
+        (PORT datad (4237:4237:4237) (4429:4429:4429))
+        (IOPATH dataa combout (421:421:421) (428:428:428))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~52\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (283:283:283) (316:316:316))
+        (PORT datab (4296:4296:4296) (4545:4545:4545))
+        (PORT datac (1082:1082:1082) (1000:1000:1000))
+        (PORT datad (3718:3718:3718) (3982:3982:3982))
+        (IOPATH dataa combout (393:393:393) (407:407:407))
+        (IOPATH datab combout (473:473:473) (487:487:487))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux91\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4638:4638:4638) (4906:4906:4906))
+        (PORT datab (4371:4371:4371) (4700:4700:4700))
+        (PORT datac (3737:3737:3737) (4014:4014:4014))
+        (PORT datad (4365:4365:4365) (4612:4612:4612))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux70\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4256:4256:4256) (4601:4601:4601))
+        (PORT datab (4712:4712:4712) (4947:4947:4947))
+        (PORT datac (4183:4183:4183) (4491:4491:4491))
+        (PORT datad (3759:3759:3759) (4023:4023:4023))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (455:455:455) (424:424:424))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~13\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (856:856:856) (814:814:814))
+        (PORT datac (3857:3857:3857) (4081:4081:4081))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux83\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4679:4679:4679) (4969:4969:4969))
+        (PORT datab (4470:4470:4470) (4758:4758:4758))
+        (PORT datac (3746:3746:3746) (4037:4037:4037))
+        (PORT datad (4326:4326:4326) (4657:4657:4657))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (472:472:472) (452:452:452))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux76\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4639:4639:4639) (4906:4906:4906))
+        (PORT datab (4371:4371:4371) (4700:4700:4700))
+        (PORT datac (3737:3737:3737) (4013:4013:4013))
+        (PORT datad (4365:4365:4365) (4612:4612:4612))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~11\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (282:282:282) (315:315:315))
+        (PORT datab (4371:4371:4371) (4699:4699:4699))
+        (PORT datac (3856:3856:3856) (4081:4081:4081))
+        (PORT datad (4364:4364:4364) (4611:4611:4611))
+        (IOPATH dataa combout (453:453:453) (446:446:446))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~12\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (3766:3766:3766) (4031:4031:4031))
+        (PORT datab (538:538:538) (501:501:501))
+        (PORT datac (4226:4226:4226) (4529:4529:4529))
+        (PORT datad (242:242:242) (261:261:261))
+        (IOPATH dataa combout (481:481:481) (491:491:491))
+        (IOPATH datab combout (494:494:494) (496:496:496))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\Mux107\~14\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (854:854:854) (764:764:764))
+        (PORT datab (281:281:281) (307:307:307))
+        (PORT datac (4223:4223:4223) (4526:4526:4526))
+        (PORT datad (240:240:240) (258:258:258))
+        (IOPATH dataa combout (461:461:461) (481:481:481))
+        (IOPATH datab combout (432:432:432) (433:433:433))
+        (IOPATH datac combout (327:327:327) (315:315:315))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~53\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1699:1699:1699) (1559:1559:1559))
+        (PORT datab (1169:1169:1169) (1069:1069:1069))
+        (PORT datac (4626:4626:4626) (4861:4861:4861))
+        (PORT datad (1151:1151:1151) (1044:1044:1044))
+        (IOPATH dataa combout (432:432:432) (446:446:446))
+        (IOPATH datab combout (472:472:472) (473:473:473))
+        (IOPATH datac combout (324:324:324) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~54\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (4317:4317:4317) (4627:4627:4627))
+        (PORT datab (4679:4679:4679) (4909:4909:4909))
+        (PORT datac (3753:3753:3753) (4031:4031:4031))
+        (IOPATH dataa combout (448:448:448) (472:472:472))
+        (IOPATH datab combout (454:454:454) (473:473:473))
+        (IOPATH datac combout (324:324:324) (315:315:315))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE \\c\~55\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (285:285:285) (318:318:318))
+        (PORT datab (4673:4673:4673) (4900:4900:4900))
+        (PORT datac (248:248:248) (279:279:279))
+        (PORT datad (1235:1235:1235) (1142:1142:1142))
+        (IOPATH dataa combout (432:432:432) (446:446:446))
+        (IOPATH datab combout (437:437:437) (436:436:436))
+        (IOPATH datac combout (327:327:327) (316:316:316))
+        (IOPATH datad combout (177:177:177) (155:155:155))
+      )
+    )
+  )
+)

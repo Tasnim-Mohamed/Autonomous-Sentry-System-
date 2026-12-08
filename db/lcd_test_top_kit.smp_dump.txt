@@ -1,0 +1,10 @@
+
+State Machine - |lcd_test_top_kit|lcd_controller:u_lcd|state
+Name state.ST_IDLE state.ST_NEXT state.ST_WAIT state.ST_EHIGH state.ST_SETUP state.ST_LOAD state.ST_POWER 
+state.ST_POWER 0 0 0 0 0 0 0 
+state.ST_LOAD 0 0 0 0 0 1 1 
+state.ST_SETUP 0 0 0 0 1 0 1 
+state.ST_EHIGH 0 0 0 1 0 0 1 
+state.ST_WAIT 0 0 1 0 0 0 1 
+state.ST_NEXT 0 1 0 0 0 0 1 
+state.ST_IDLE 1 0 0 0 0 0 1 
