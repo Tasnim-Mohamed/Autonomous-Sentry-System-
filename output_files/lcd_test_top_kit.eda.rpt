@@ -1,5 +1,5 @@
 EDA Netlist Writer report for lcd_test_top_kit
-Mon Dec 07 22:58:12 2026
+Tue Dec 08 17:34:28 2026
 Quartus II 64-Bit Version 13.1.0 Build 162 10/23/2013 SJ Web Edition
 
 
@@ -36,9 +36,9 @@ applicable agreement for further details.
 +-------------------------------------------------------------------+
 ; EDA Netlist Writer Summary                                        ;
 +---------------------------+---------------------------------------+
-; EDA Netlist Writer Status ; Successful - Mon Dec 07 22:58:12 2026 ;
+; EDA Netlist Writer Status ; Successful - Tue Dec 08 17:34:28 2026 ;
 ; Revision Name             ; lcd_test_top_kit                      ;
-; Top-level Entity Name     ; msg_rom                               ;
+; Top-level Entity Name     ; key_debounce                          ;
 ; Family                    ; Cyclone IV E                          ;
 ; Simulation Files Creation ; Successful                            ;
 +---------------------------+---------------------------------------+
@@ -88,7 +88,7 @@ applicable agreement for further details.
 Info: *******************************************************************
 Info: Running Quartus II 64-Bit EDA Netlist Writer
     Info: Version 13.1.0 Build 162 10/23/2013 SJ Web Edition
-    Info: Processing started: Mon Dec 07 22:58:11 2026
+    Info: Processing started: Tue Dec 08 17:34:27 2026
 Info: Command: quartus_eda --read_settings_files=off --write_settings_files=off lcd_test_top_kit -c lcd_test_top_kit
 Info (204019): Generated file lcd_test_top_kit_8_1200mv_85c_slow.vho in folder "G:/Assignments/Final project Computer Arch/simulation/modelsim/" for EDA simulation tool
 Info (204019): Generated file lcd_test_top_kit_8_1200mv_0c_slow.vho in folder "G:/Assignments/Final project Computer Arch/simulation/modelsim/" for EDA simulation tool
@@ -99,8 +99,8 @@ Info (204019): Generated file lcd_test_top_kit_8_1200mv_0c_vhd_slow.sdo in folde
 Info (204019): Generated file lcd_test_top_kit_min_1200mv_0c_vhd_fast.sdo in folder "G:/Assignments/Final project Computer Arch/simulation/modelsim/" for EDA simulation tool
 Info (204019): Generated file lcd_test_top_kit_vhd.sdo in folder "G:/Assignments/Final project Computer Arch/simulation/modelsim/" for EDA simulation tool
 Info: Quartus II 64-Bit EDA Netlist Writer was successful. 0 errors, 0 warnings
-    Info: Peak virtual memory: 4543 megabytes
-    Info: Processing ended: Mon Dec 07 22:58:12 2026
+    Info: Peak virtual memory: 4548 megabytes
+    Info: Processing ended: Tue Dec 08 17:34:28 2026
     Info: Elapsed time: 00:00:01
     Info: Total CPU time (on all processors): 00:00:01
 

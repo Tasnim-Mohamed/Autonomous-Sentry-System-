@@ -1,26 +1,25 @@
--- debounce.vhd: Button debouncer for N inputs
--- clean : Debounced button level ('1' = pressed regardless of active polarity)
--- press : Single-clock pulse asserted on button press edge
+-- key_debounce.vhd: 4-key debouncer synchronized to clk with active-low n_rst
 library ieee;
 use ieee.std_logic_1164.all;
+use work.radar_pkg.all;
 
-entity debounce is
+entity key_debounce is
   generic (
     N          : integer := 4;
-    CLK_HZ     : integer := 50_000_000;
+    CLK_HZ     : integer := CLK_FREQ;
     MS         : integer := 10;
-    ACTIVE_LOW : boolean := true      -- Kit pushbuttons (KEY) read '0' when pressed
+    ACTIVE_LOW : boolean := true
   );
   port (
-    clk   : in  std_logic;
-    rst   : in  std_logic;
-    raw   : in  std_logic_vector(N - 1 downto 0);
-    clean : out std_logic_vector(N - 1 downto 0);
-    press : out std_logic_vector(N - 1 downto 0)
+    clk       : in  std_logic;
+    n_rst     : in  std_logic; -- active-low reset
+    raw       : in  std_logic_vector(N - 1 downto 0);
+    key_in    : out std_logic_vector(N - 1 downto 0); -- debounced active-high level
+    key_press : out std_logic_vector(N - 1 downto 0)  -- single-cycle pulse on press
   );
-end entity;
+end entity key_debounce;
 
-architecture rtl of debounce is
+architecture rtl of key_debounce is
   constant LIMIT : integer := (CLK_HZ / 1000) * MS;
   type cnt_arr is array (0 to N - 1) of integer range 0 to LIMIT;
   signal cnt    : cnt_arr := (others => 0);
@@ -28,20 +27,19 @@ architecture rtl of debounce is
   signal stable : std_logic_vector(N - 1 downto 0) := (others => '0');
   signal prev   : std_logic_vector(N - 1 downto 0) := (others => '0');
 begin
-  clean <= stable;
+  key_in <= stable;
 
   process(clk)
   begin
     if rising_edge(clk) then
-      if rst = '1' then
-        s0     <= (others => '0');
-        s1     <= (others => '0');
-        stable <= (others => '0');
-        prev   <= (others => '0');
-        cnt    <= (others => 0);
-        press  <= (others => '0');
+      if n_rst = '0' then
+        s0        <= (others => '0');
+        s1        <= (others => '0');
+        stable    <= (others => '0');
+        prev      <= (others => '0');
+        cnt       <= (others => 0);
+        key_press <= (others => '0');
       else
-        -- Two-stage synchronizer with polarity normalization
         if ACTIVE_LOW then
           s0 <= not raw;
         else
@@ -60,9 +58,9 @@ begin
           end if;
         end loop;
 
-        prev  <= stable;
-        press <= stable and (not prev);
+        prev      <= stable;
+        key_press <= stable and (not prev);
       end if;
     end if;
   end process;
-end architecture;
+end architecture rtl;

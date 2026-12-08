@@ -1,0 +1,43 @@
+# Reading G:/Computer_ARC_Tool/modelsim_ase/tcl/vsim/pref.tcl 
+# do lcd_test_top_kit_run_msim_rtl_vhdl.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying G:\Computer_ARC_Tool\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied G:\Computer_ARC_Tool\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vcom -93 -work work {G:/Assignments/Final project Computer Arch/radar_pkg.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling package radar_pkg
+# vcom -93 -work work {G:/Assignments/Final project Computer Arch/key_debounce.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package radar_pkg
+# -- Compiling entity key_debounce
+# -- Compiling architecture rtl of key_debounce
+# 
+vsim -voptargs=+acc work.key_debounce
+# vsim -voptargs=+acc work.key_debounce 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.radar_pkg
+# Loading work.key_debounce(rtl)
+add wave  \
+sim:/key_debounce/clk \
+sim:/key_debounce/n_rst \
+sim:/key_debounce/raw \
+sim:/key_debounce/key_in \
+sim:/key_debounce/key_press
